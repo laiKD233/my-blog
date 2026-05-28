@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="个人博客静态网页模板" />
+    <title>左耳近心 | 个人博客</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="dark">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#hero">左耳近心</a>
+        <nav class="nav">
+          <a href="#posts">文章</a>
+          <a href="#about">关于我</a>
+          <a href="#contact">联系我</a>
+        </nav>
+        <button id="theme-toggle" class="theme-toggle" aria-label="切换主题">
+          <span>🌙</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="hero">
+        <div class="container hero-layout">
+          <div>
+            <p class="hero-tag">PERSONAL BLOG</p>
+            <h1>你好，我是左耳近心</h1>
+            <p class="hero-subtitle">
+              这里是我的个人博客，记录技术、生活和思考，欢迎大家访问。
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#posts">查看文章</a>
+              <a class="btn btn-ghost" href="#contact">联系我</a>
+            </div>
+          </div>
+          <div class="avatar-shell">
+            <div class="avatar-ring">
+              <img class="avatar-img" src="./myavatar.jpg" alt="我的头像" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="posts" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>最新文章</h2>
+            <p>欢迎大家访问我的博客，查看我的最新文章。</p>
+          </div>
+          <div class="post-grid">
+            <article class="post-card">
+              <p class="post-meta">2026-03-31 · 分类：技术</p>
+              <h3>AI 的兴起与未来</h3>
+              <p>
+                在 AI 的浪潮中，我们应该如何应对，如何利用 AI 提高工作效率，如何利用 AI 创造价值。
+              </p>
+              <a href="#" class="post-link">阅读全文 →</a>
+            </article>
+
+            <article class="post-card">
+              <p class="post-meta">2026-03-15 · 分类：随笔</p>
+              <h3>如何利用 AI 提高工作效率</h3>
+              <p>
+                AI 的兴起，让我们不得不面对一个现实，那就是我们可能要失业了。
+              </p>
+              <a href="#" class="post-link">阅读全文 →</a>
+            </article>
+
+            <article class="post-card">
+              <p class="post-meta">2026-02-27 · 分类：项目</p>
+              <h3>如何利用 AI 创造价值</h3>
+              <p>
+                AI 能做什么，不能做什么，我们应该如何利用 AI 创造价值。
+              </p>
+              <a href="#" class="post-link">阅读全文 →</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section section-muted">
+        <div class="container about-grid">
+          <div>
+            <h2>关于我</h2>
+            <p>
+              我是左耳近心，一个喜欢研究技术的程序员，喜欢分享自己的技术经验，喜欢研究新技术，喜欢分享自己的生活。
+              <br>
+              就读于江西财经大学软件工程专业。
+              <br>
+              擅长前端开发，java开发，全栈开发。
+              <br>
+              喜欢篮球和音乐。
+            </p>
+          </div>
+          <div class="about-card">
+            <h3>个人信息</h3>
+            <ul>
+              <li>所在地：江西南昌</li>
+              <li>职业：程序员</li>
+              <li>技能：前端开发，java开发，全栈开发</li>
+              <li>目标：成为一名优秀的程序员</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>联系我</h2>
+            <p>欢迎大家联系我，一起交流技术，一起分享生活。</p>
+          </div>
+          <div class="contact-box">
+            <p>邮箱：3167269314@qq.com</p>
+            <p>GitHub：<a href="https://github.com/laiKD233" target="_blank" rel="noopener noreferrer" style="text-decoration: none">laiKD233</a></p>
+            <p>微信：18460347716</p>
+          </div>
+          <!-- 气泡可跟博客主题；聊天面板在 iframe 内，明暗需在 Dify 后台或依赖系统深色偏好 -->
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> 左耳近心. All rights reserved.</p>
+      </div>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+  <script>
+    window.difyChatbotConfig = {
+     token: 'G1MWeAAlEjeHlb6F',
+     baseUrl: 'http://127.0.0.1',
+     inputs: {
+       // You can define the inputs from the Start node here
+       // key is the variable name
+       // e.g.
+       // name: "NAME"
+     },
+     systemVariables: {
+       // user_id: 'YOU CAN DEFINE USER ID HERE',
+       // conversation_id: 'YOU CAN DEFINE CONVERSATION ID HERE, IT MUST BE A VALID UUID',
+     },
+     userVariables: {
+       // avatar_url: 'YOU CAN DEFINE USER AVATAR URL HERE',
+       // name: 'YOU CAN DEFINE USER NAME HERE',
+     },
+    }
+   </script>
+   <script
+    src="http://127.0.0.1/embed.min.js"
+    id="G1MWeAAlEjeHlb6F"
+    defer>
+   </script>
+   <style>
+      #dify-chatbot-bubble-window {
+        width: 34rem !important;
+        height: 40rem !important;
+      }
+   </style>
+</html>
